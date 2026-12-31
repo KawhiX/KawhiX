@@ -1,20 +1,10 @@
 # Hi, I'm Scott 👋
 
-I'm a startup co-founder based in China. I build AI-powered products and have worked across mobile, frontend, and backend development.
+I studied Network Engineering at China University of Geosciences (Wuhan) from 2016 to 2020.
 
-I joined ByteDance upon graduation in 2020 and later became a Senior Software Engineer.
+After graduation, I spent six years at ByteDance, working across the stack and eventually becoming a Senior Software Engineer.
 
-I'm currently pursuing a master's degree in Computer Science at the University of Macau.
-
-## Experience
-
-- **Co-founder** · Startup · 2026–present
-- **Senior Software Engineer** · ByteDance · 2020–2026
-
-## Education
-
-- **University of Macau** · Master's in Computer Science · 2026–present
-- **China University of Geosciences (Wuhan)** · Bachelor's in Network Engineering, School of Computer Science · 2016–2020
+In 2026, I co-founded a startup and began pursuing a master's degree in Computer Science at the University of Macau. I'm currently building AI-powered products.
 
 ## Tech Stack
 
